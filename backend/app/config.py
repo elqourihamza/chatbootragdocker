@@ -12,7 +12,7 @@ AZURE_EMBEDDING_DEPLOYMENT = os.getenv("AZURE_EMBEDDING_DEPLOYMENT")
 PINECONE_API_KEY = os.getenv("PINECONE_API_KEY")
 PINECONE_INDEX_NAME = os.getenv("PINECONE_INDEX_NAME")
 PINECONE_ENV = os.getenv("PINECONE_ENV")
-PINECONE_NAMESPACE = os.getenv("PINECONE_NAMESPACE") # Added based on usage in rag_pipeline.py
+PINECONE_NAMESPACE = os.getenv("PINECONE_NAMESPACE") or None  # Convert empty string to None
 
 try:
     PINECONE_DIMENSION = int(os.getenv("PINECONE_DIMENSION", "1536"))
